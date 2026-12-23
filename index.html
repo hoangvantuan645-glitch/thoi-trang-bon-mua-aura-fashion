@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="AURA Fashion - Website bán thời trang nam nữ: áo sơ mi, blazer, đầm, chân váy, áo khoác. Form chuẩn, chất liệu tốt, giá hợp lý.">
-  <title>AURA Fashion - Thời trang nam nữ</title>
+  <title>AURA Fashion - Trang chủ</title>
   <link rel="icon" type="image/webp" href="images/favicon.webp">
 
   <!-- Bootstrap 5 + Bootstrap Icons (CDN) -->
@@ -31,8 +31,8 @@
   <!-- ============ MENU ============ -->
   <nav class="navbar navbar-expand-lg bg-white sticky-top site-nav" id="mainNav">
     <div class="container">
-      <a class="navbar-brand" href="#home" aria-label="AURA Fashion - Trang chủ">
-        <img src="images/AURA Fashion Ribbon Logo.webp" alt="AURA Fashion" width="66" height="44" decoding="async">
+      <a class="navbar-brand" href="thoitrang.html" aria-label="AURA Fashion - Trang chủ">
+        <img src="images/AURA Fashion Ribbon Logo.webp" alt="AURA Fashion" width="66" height="44">
       </a>
 
       <div class="d-flex align-items-center gap-2 order-lg-3">
@@ -47,27 +47,26 @@
 
       <div class="collapse navbar-collapse" id="navMenu">
         <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
-          <li class="nav-item"><a class="nav-link active" href="#home">Trang chủ</a></li>
-          <li class="nav-item"><a class="nav-link" href="#about">Giới thiệu</a></li>
+          <li class="nav-item"><a class="nav-link active" href="thoitrang.html">Trang chủ</a></li>
+          <li class="nav-item"><a class="nav-link" href="gioi-thieu.html">Giới thiệu</a></li>
           <li class="nav-item dropdown">
             <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Danh mục sản phẩm</a>
             <ul class="dropdown-menu">
-              <li><a class="dropdown-item js-filter-link" href="#products" data-filter="nam">Thời trang nam</a></li>
-              <li><a class="dropdown-item js-filter-link" href="#products" data-filter="nu">Thời trang nữ</a></li>
+              <li><a class="dropdown-item js-filter-link" href="san-pham.html?filter=nam" data-filter="nam">Thời trang nam</a></li>
+              <li><a class="dropdown-item js-filter-link" href="san-pham.html?filter=nu" data-filter="nu">Thời trang nữ</a></li>
               <li><hr class="dropdown-divider"></li>
-              <li><a class="dropdown-item js-filter-link" href="#products" data-filter="all">Tất cả sản phẩm</a></li>
+              <li><a class="dropdown-item js-filter-link" href="san-pham.html?filter=all" data-filter="all">Tất cả sản phẩm</a></li>
             </ul>
           </li>
-          <li class="nav-item"><a class="nav-link" href="#guide">Hướng dẫn mua hàng</a></li>
-          <li class="nav-item"><a class="nav-link" href="#contact">Liên hệ</a></li>
+          <li class="nav-item"><a class="nav-link" href="huong-dan.html">Hướng dẫn mua hàng</a></li>
+          <li class="nav-item"><a class="nav-link" href="lien-he.html">Liên hệ</a></li>
         </ul>
       </div>
     </div>
   </nav>
 
   <main>
-    <!-- ============ SLIDER (CAROUSEL) ============ -->
-    <section id="home" aria-label="Bộ sưu tập nổi bật">
+<section id="home" aria-label="Bộ sưu tập nổi bật">
       <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="5500">
         <div class="carousel-indicators">
           <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
@@ -77,27 +76,27 @@
 
         <div class="carousel-inner">
           <div class="carousel-item active">
-            <img src="images/banner1-thu-dong.webp" class="hero-img" alt="Bộ sưu tập thu đông: áo khoác trench và blazer" fetchpriority="high" decoding="async">
+            <img src="images/banner1-thu-dong.webp" class="hero-img" alt="Bộ sưu tập thu đông: áo khoác trench và blazer">
             <div class="carousel-caption hero-caption">
               <h1>Bộ sưu tập Thu Đông 2026</h1>
               <p>Áo khoác, blazer và len mềm cho những ngày se lạnh. Gọn dáng, dễ phối, mặc đi làm hay đi chơi đều đẹp.</p>
-              <a href="#products" class="btn btn-aura btn-lg">Xem bộ sưu tập</a>
+              <a href="san-pham.html" class="btn btn-aura btn-lg">Xem bộ sưu tập</a>
             </div>
           </div>
           <div class="carousel-item">
-            <img src="images/banner2-sale.webp" class="hero-img" alt="Ưu đãi thời trang nữ: đầm và chân váy" loading="lazy" decoding="async">
+            <img src="images/banner2-sale.webp" class="hero-img" alt="Ưu đãi thời trang nữ: đầm và chân váy">
             <div class="carousel-caption hero-caption">
               <h2 class="h1">Giảm đến 30% thời trang nữ</h2>
               <p>Đầm midi, chân váy xếp ly và áo len cổ lọ. Ưu đãi áp dụng đến hết tháng này.</p>
-              <a href="#products" class="btn btn-aura btn-lg js-filter-link" data-filter="nu">Mua đồ nữ ngay</a>
+              <a href="san-pham.html?filter=nu" class="btn btn-aura btn-lg">Mua đồ nữ ngay</a>
             </div>
           </div>
           <div class="carousel-item">
-            <img src="images/banner3-nam.webp" class="hero-img" alt="Thời trang nam: sơ mi và quần kaki" loading="lazy" decoding="async">
+            <img src="images/banner3-nam.webp" class="hero-img" alt="Thời trang nam: sơ mi và quần kaki">
             <div class="carousel-caption hero-caption">
               <h2 class="h1">Gọn gàng cho quý ông công sở</h2>
               <p>Sơ mi Oxford, quần kaki và polo. Vải thoáng, ít nhăn, giữ form sau nhiều lần giặt.</p>
-              <a href="#products" class="btn btn-aura btn-lg js-filter-link" data-filter="nam">Mua đồ nam ngay</a>
+              <a href="san-pham.html?filter=nam" class="btn btn-aura btn-lg">Mua đồ nam ngay</a>
             </div>
           </div>
         </div>
@@ -113,55 +112,13 @@
       </div>
     </section>
 
-    <!-- ============ GIỚI THIỆU ============ -->
-    <section id="about" class="section">
-      <div class="container">
-        <div class="row align-items-center g-5">
-          <div class="col-lg-6">
-            <h2 class="section-title text-start">Mặc đẹp không cần mặc nhiều</h2>
-            <p class="lead-text">Bạn muốn ăn mặc chỉn chu nhưng không biết chọn món nào, phối ra sao? AURA chọn sẵn những món cơ bản, đúng form, để bạn mặc là ổn ngay.</p>
-            <p class="text-muted">Mỗi sản phẩm đều được may từ vải tuyển chọn, thử form trên nhiều dáng người và kèm gợi ý phối đồ từ stylist. Bạn không cần mua cả tủ đồ, chỉ cần vài món đúng.</p>
-            <a href="#products" class="btn btn-aura mt-2">Khám phá sản phẩm</a>
-          </div>
-          <div class="col-lg-6">
-            <img src="images/gioi-thieu.webp" class="img-fluid about-img" alt="Giá treo quần áo thời trang nam nữ" loading="lazy" decoding="async">
-          </div>
-        </div>
-
-        <div class="row g-4 mt-4 pt-3">
-          <div class="col-md-4">
-            <div class="feature">
-              <i class="bi bi-rulers feature-icon"></i>
-              <h3 class="h5">Form chuẩn dáng</h3>
-              <p class="text-muted mb-0">Bảng size chi tiết, thử trên nhiều dáng người để bạn chọn đúng size ngay lần đầu.</p>
-            </div>
-          </div>
-          <div class="col-md-4">
-            <div class="feature">
-              <i class="bi bi-droplet-half feature-icon"></i>
-              <h3 class="h5">Chất liệu tuyển chọn</h3>
-              <p class="text-muted mb-0">Cotton, linen và len mềm, thoáng mát, ít nhăn, giữ màu sau nhiều lần giặt.</p>
-            </div>
-          </div>
-          <div class="col-md-4">
-            <div class="feature">
-              <i class="bi bi-person-check feature-icon"></i>
-              <h3 class="h5">Stylist đồng hành</h3>
-              <p class="text-muted mb-0">Nhắn tin để được gợi ý phối đồ theo dáng người, màu da và hoàn cảnh sử dụng.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ DANH MỤC NAM / NỮ ============ -->
-    <section id="categories" class="section section-soft">
+<section id="categories" class="section section-soft">
       <div class="container">
         <h2 class="section-title">Mua sắm theo danh mục</h2>
         <div class="row g-4">
           <div class="col-md-6">
-            <a href="#products" class="category-tile js-filter-link" data-filter="nam">
-              <img src="images/danh-muc-nam.webp" alt="Thời trang nam" loading="lazy" decoding="async">
+            <a href="san-pham.html?filter=nam" class="category-tile">
+              <img src="images/danh-muc-nam.webp" alt="Thời trang nam">
               <span class="category-label">
                 <strong>Thời trang nam</strong>
                 <small>Sơ mi, quần, blazer, polo</small>
@@ -169,536 +126,13 @@
             </a>
           </div>
           <div class="col-md-6">
-            <a href="#products" class="category-tile js-filter-link" data-filter="nu">
-              <img src="images/danh-muc-nu.webp" alt="Thời trang nữ" loading="lazy" decoding="async">
+            <a href="san-pham.html?filter=nu" class="category-tile">
+              <img src="images/danh-muc-nu.webp" alt="Thời trang nữ">
               <span class="category-label">
                 <strong>Thời trang nữ</strong>
                 <small>Đầm, chân váy, áo khoác, áo len</small>
               </span>
             </a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ SẢN PHẨM NỔI BẬT ============ -->
-    <section id="products" class="section">
-      <div class="container">
-        <h2 class="section-title">Sản phẩm nổi bật</h2>
-
-        <div class="filter-bar d-flex justify-content-center flex-wrap gap-2 mb-5" role="group" aria-label="Lọc sản phẩm">
-          <button type="button" class="btn btn-filter active" data-filter="all">Tất cả</button>
-          <button type="button" class="btn btn-filter" data-filter="nam">Nam</button>
-          <button type="button" class="btn btn-filter" data-filter="nu">Nữ</button>
-        </div>
-
-        <div class="row g-4" id="productList">
-
-          <!-- Sản phẩm 1 -->
-          <div class="col-6 col-lg-3 product-item" data-category="nam">
-            <article class="product-card h-100">
-              <div class="product-thumb">
-                <img src="images/sp1-somi-oxford.webp" alt="Áo sơ mi Oxford trắng" loading="lazy" decoding="async">
-                <span class="badge-sale">-27%</span>
-              </div>
-              <div class="product-body">
-                <h3 class="product-name">Áo sơ mi Oxford trắng</h3>
-                <p class="product-desc">Cotton Oxford dày vừa, cổ đứng, mặc đi làm hay đi chơi đều gọn.</p>
-                <div class="rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> <span>4.7 (320)</span></div>
-                <div class="price"><strong>399.000đ</strong> <del>549.000đ</del></div>
-                <button type="button" class="btn btn-aura w-100 btn-add" data-id="sp1" data-name="Áo sơ mi Oxford trắng" data-price="399000" data-img="images/sp1-somi-oxford.webp"><i class="bi bi-bag-plus me-1"></i>Thêm vào giỏ</button>
-              </div>
-            </article>
-          </div>
-
-          <!-- Sản phẩm 2 -->
-          <div class="col-6 col-lg-3 product-item" data-category="nam">
-            <article class="product-card h-100">
-              <div class="product-thumb">
-                <img src="images/sp2-quan-kaki.webp" alt="Quần kaki slim-fit màu be" loading="lazy" decoding="async">
-                <span class="badge-sale">-22%</span>
-              </div>
-              <div class="product-body">
-                <h3 class="product-name">Quần kaki slim-fit</h3>
-                <p class="product-desc">Kaki co giãn nhẹ, ống đứng, không bai không nhăn khi ngồi lâu.</p>
-                <div class="rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i> <span>4.4 (210)</span></div>
-                <div class="price"><strong>459.000đ</strong> <del>590.000đ</del></div>
-                <button type="button" class="btn btn-aura w-100 btn-add" data-id="sp2" data-name="Quần kaki slim-fit" data-price="459000" data-img="images/sp2-quan-kaki.webp"><i class="bi bi-bag-plus me-1"></i>Thêm vào giỏ</button>
-              </div>
-            </article>
-          </div>
-
-          <!-- Sản phẩm 3 -->
-          <div class="col-6 col-lg-3 product-item" data-category="nam">
-            <article class="product-card h-100">
-              <div class="product-thumb">
-                <img src="images/sp3-blazer-nam.webp" alt="Áo blazer nam màu xám" loading="lazy" decoding="async">
-                <span class="badge-sale">-24%</span>
-              </div>
-              <div class="product-body">
-                <h3 class="product-name">Áo blazer nam xám</h3>
-                <p class="product-desc">Dáng vừa vai, lót lụa mềm, mặc với sơ mi hay áo thun đều đẹp.</p>
-                <div class="rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i> <span>4.9 (150)</span></div>
-                <div class="price"><strong>1.290.000đ</strong> <del>1.690.000đ</del></div>
-                <button type="button" class="btn btn-aura w-100 btn-add" data-id="sp3" data-name="Áo blazer nam xám" data-price="1290000" data-img="images/sp3-blazer-nam.webp"><i class="bi bi-bag-plus me-1"></i>Thêm vào giỏ</button>
-              </div>
-            </article>
-          </div>
-
-          <!-- Sản phẩm 4 -->
-          <div class="col-6 col-lg-3 product-item" data-category="nam">
-            <article class="product-card h-100">
-              <div class="product-thumb">
-                <img src="images/sp4-polo-navy.webp" alt="Áo polo pique màu xanh navy" loading="lazy" decoding="async">
-                <span class="badge-sale">-26%</span>
-              </div>
-              <div class="product-body">
-                <h3 class="product-name">Áo polo pique navy</h3>
-                <p class="product-desc">Vải pique thoáng khí, cổ bo chắc, giữ form sau nhiều lần giặt.</p>
-                <div class="rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> <span>4.6 (480)</span></div>
-                <div class="price"><strong>289.000đ</strong> <del>389.000đ</del></div>
-                <button type="button" class="btn btn-aura w-100 btn-add" data-id="sp4" data-name="Áo polo pique navy" data-price="289000" data-img="images/sp4-polo-navy.webp"><i class="bi bi-bag-plus me-1"></i>Thêm vào giỏ</button>
-              </div>
-            </article>
-          </div>
-
-          <!-- Sản phẩm 9 -->
-          <div class="col-6 col-lg-3 product-item" data-category="nam">
-            <article class="product-card h-100">
-              <div class="product-thumb">
-                <img src="images/sp9-bomber-den.webp" alt="Áo khoác bomber nam màu đen" loading="lazy" decoding="async">
-              </div>
-              <div class="product-body">
-                <h3 class="product-name">Áo khoác bomber đen</h3>
-                <p class="product-desc">Bomber đen dễ phối, giữ ấm nhẹ, phù hợp đi học và dạo phố.</p>
-                <div class="price"><strong>899.000đ</strong></div>
-                <button type="button" class="btn btn-aura w-100 btn-add" data-id="sp9" data-name="Áo khoác bomber đen" data-price="899000" data-img="images/sp9-bomber-den.webp"><i class="bi bi-bag-plus me-1"></i>Thêm vào giỏ</button>
-              </div>
-            </article>
-          </div>
-
-          <!-- Sản phẩm 10 -->
-          <div class="col-6 col-lg-3 product-item" data-category="nam">
-            <article class="product-card h-100">
-              <div class="product-thumb">
-                <img src="images/sp10-jeans-xanh-nam.webp" alt="Quần jeans xanh nam" loading="lazy" decoding="async">
-              </div>
-              <div class="product-body">
-                <h3 class="product-name">Quần jeans xanh nam</h3>
-                <p class="product-desc">Denim bền, phom gọn, dễ phối cùng áo thun hoặc sơ mi.</p>
-                <div class="price"><strong>599.000đ</strong></div>
-                <button type="button" class="btn btn-aura w-100 btn-add" data-id="sp10" data-name="Quần jeans xanh nam" data-price="599000" data-img="images/sp10-jeans-xanh-nam.webp"><i class="bi bi-bag-plus me-1"></i>Thêm vào giỏ</button>
-              </div>
-            </article>
-          </div>
-
-          <!-- Sản phẩm 11 -->
-          <div class="col-6 col-lg-3 product-item" data-category="nam">
-            <article class="product-card h-100">
-              <div class="product-thumb">
-                <img src="images/sp11-ao-len-xam-nam.webp" alt="Áo len nam màu xám" loading="lazy" decoding="async">
-              </div>
-              <div class="product-body">
-                <h3 class="product-name">Áo len xám nam</h3>
-                <p class="product-desc">Áo len cổ tròn mềm mại, giữ ấm và dễ phối trong mùa lạnh.</p>
-                <div class="price"><strong>529.000đ</strong></div>
-                <button type="button" class="btn btn-aura w-100 btn-add" data-id="sp11" data-name="Áo len xám nam" data-price="529000" data-img="images/sp11-ao-len-xam-nam.webp"><i class="bi bi-bag-plus me-1"></i>Thêm vào giỏ</button>
-              </div>
-            </article>
-          </div>
-
-          <!-- Sản phẩm 12 -->
-          <div class="col-6 col-lg-3 product-item" data-category="nam">
-            <article class="product-card h-100">
-              <div class="product-thumb">
-                <img src="images/sp12-that-lung-da-nam.webp" class="product-img-contain" alt="Thắt lưng da nam màu nâu" loading="lazy" decoding="async">
-              </div>
-              <div class="product-body">
-                <h3 class="product-name">Thắt lưng da nâu</h3>
-                <p class="product-desc">Thắt lưng da nâu với khóa kim loại, hoàn thiện trang phục công sở và thường ngày.</p>
-                <div class="price"><strong>299.000đ</strong></div>
-                <button type="button" class="btn btn-aura w-100 btn-add" data-id="sp12" data-name="Thắt lưng da nâu" data-price="299000" data-img="images/sp12-that-lung-da-nam.webp"><i class="bi bi-bag-plus me-1"></i>Thêm vào giỏ</button>
-              </div>
-            </article>
-          </div>
-
-          <!-- Sản phẩm 14 -->
-          <div class="col-6 col-lg-3 product-item" data-category="nam">
-            <article class="product-card h-100">
-              <div class="product-thumb">
-                <img src="images/sp14-vi-da-den-nam.webp" class="product-img-contain" alt="Ví da nam màu đen" loading="lazy" decoding="async">
-              </div>
-              <div class="product-body">
-                <h3 class="product-name">Ví da đen nam</h3>
-                <p class="product-desc">Ví da đen nhỏ gọn, nhiều ngăn tiện dụng cho nhu cầu hằng ngày.</p>
-                <div class="price"><strong>359.000đ</strong></div>
-                <button type="button" class="btn btn-aura w-100 btn-add" data-id="sp14" data-name="Ví da đen nam" data-price="359000" data-img="images/sp14-vi-da-den-nam.webp"><i class="bi bi-bag-plus me-1"></i>Thêm vào giỏ</button>
-              </div>
-            </article>
-          </div>
-
-          <!-- Sản phẩm 15 -->
-          <div class="col-6 col-lg-3 product-item" data-category="nam">
-            <article class="product-card h-100">
-              <div class="product-thumb">
-                <img src="images/sp15-ao-khoac-the-thao-nam.webp" alt="Áo khoác thể thao nam xanh navy" loading="lazy" decoding="async">
-              </div>
-              <div class="product-body">
-                <h3 class="product-name">Áo khoác thể thao navy</h3>
-                <p class="product-desc">Áo khoác nhẹ màu navy, tiện vận động và mặc ngoài khi trời se lạnh.</p>
-                <div class="price"><strong>799.000đ</strong></div>
-                <button type="button" class="btn btn-aura w-100 btn-add" data-id="sp15" data-name="Áo khoác thể thao navy" data-price="799000" data-img="images/sp15-ao-khoac-the-thao-nam.webp"><i class="bi bi-bag-plus me-1"></i>Thêm vào giỏ</button>
-              </div>
-            </article>
-          </div>
-
-          <!-- Sản phẩm 16 -->
-          <div class="col-6 col-lg-3 product-item" data-category="nam">
-            <article class="product-card h-100">
-              <div class="product-thumb">
-                <img src="images/sp16-quan-tay-xam-nam.webp" alt="Quần tây nam màu xám" loading="lazy" decoding="async">
-              </div>
-              <div class="product-body">
-                <h3 class="product-name">Quần tây xám nam</h3>
-                <p class="product-desc">Quần tây xám phom gọn, dễ phối sơ mi khi đi làm hoặc dự sự kiện.</p>
-                <div class="price"><strong>549.000đ</strong></div>
-                <button type="button" class="btn btn-aura w-100 btn-add" data-id="sp16" data-name="Quần tây xám nam" data-price="549000" data-img="images/sp16-quan-tay-xam-nam.webp"><i class="bi bi-bag-plus me-1"></i>Thêm vào giỏ</button>
-              </div>
-            </article>
-          </div>
-
-          <!-- Sản phẩm 5 -->
-          <div class="col-6 col-lg-3 product-item" data-category="nu">
-            <article class="product-card h-100">
-              <div class="product-thumb">
-                <img src="images/sp5-dam-hoa.webp" alt="Đầm midi hoa nhí" loading="lazy" decoding="async">
-                <span class="badge-sale">-30%</span>
-              </div>
-              <div class="product-body">
-                <h3 class="product-name">Đầm midi hoa nhí</h3>
-                <p class="product-desc">Voan lót mềm, eo nhún tôn dáng, hợp đi làm, dạo phố và dự tiệc nhẹ.</p>
-                <div class="rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> <span>4.8 (390)</span></div>
-                <div class="price"><strong>549.000đ</strong> <del>790.000đ</del></div>
-                <button type="button" class="btn btn-aura w-100 btn-add" data-id="sp5" data-name="Đầm midi hoa nhí" data-price="549000" data-img="images/sp5-dam-hoa.webp"><i class="bi bi-bag-plus me-1"></i>Thêm vào giỏ</button>
-              </div>
-            </article>
-          </div>
-
-          <!-- Sản phẩm 6 -->
-          <div class="col-6 col-lg-3 product-item" data-category="nu">
-            <article class="product-card h-100">
-              <div class="product-thumb">
-                <img src="images/sp6-chan-vay.webp" alt="Chân váy xếp ly màu hồng đậm" loading="lazy" decoding="async">
-                <span class="badge-sale">-22%</span>
-              </div>
-              <div class="product-body">
-                <h3 class="product-name">Chân váy xếp ly</h3>
-                <p class="product-desc">Ly bền không bung, lưng chun sau thoải mái, phối được với áo sơ mi và áo len.</p>
-                <div class="rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i> <span>4.3 (250)</span></div>
-                <div class="price"><strong>349.000đ</strong> <del>450.000đ</del></div>
-                <button type="button" class="btn btn-aura w-100 btn-add" data-id="sp6" data-name="Chân váy xếp ly" data-price="349000" data-img="images/sp6-chan-vay.webp"><i class="bi bi-bag-plus me-1"></i>Thêm vào giỏ</button>
-              </div>
-            </article>
-          </div>
-
-          <!-- Sản phẩm 7 -->
-          <div class="col-6 col-lg-3 product-item" data-category="nu">
-            <article class="product-card h-100">
-              <div class="product-thumb">
-                <img src="images/sp7-trench.webp" alt="Áo khoác trench màu be" loading="lazy" decoding="async">
-                <span class="badge-sale">-25%</span>
-              </div>
-              <div class="product-body">
-                <h3 class="product-name">Áo khoác trench be</h3>
-                <p class="product-desc">Vải gabardine cản gió nhẹ, đai eo tôn dáng, mặc ngoài mọi trang phục.</p>
-                <div class="rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i> <span>4.9 (180)</span></div>
-                <div class="price"><strong>1.190.000đ</strong> <del>1.590.000đ</del></div>
-                <button type="button" class="btn btn-aura w-100 btn-add" data-id="sp7" data-name="Áo khoác trench be" data-price="1190000" data-img="images/sp7-trench.webp"><i class="bi bi-bag-plus me-1"></i>Thêm vào giỏ</button>
-              </div>
-            </article>
-          </div>
-
-          <!-- Sản phẩm 8 -->
-          <div class="col-6 col-lg-3 product-item" data-category="nu">
-            <article class="product-card h-100">
-              <div class="product-thumb">
-                <img src="images/sp8-ao-len.webp" alt="Áo len cổ lọ màu xanh xô thơm" loading="lazy" decoding="async">
-                <span class="badge-sale">-27%</span>
-              </div>
-              <div class="product-body">
-                <h3 class="product-name">Áo len cổ lọ</h3>
-                <p class="product-desc">Len mềm không ngứa, giữ ấm tốt, co giãn tốt, dễ phối với chân váy và quần jeans.</p>
-                <div class="rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> <span>4.7 (270)</span></div>
-                <div class="price"><strong>429.000đ</strong> <del>590.000đ</del></div>
-                <button type="button" class="btn btn-aura w-100 btn-add" data-id="sp8" data-name="Áo len cổ lọ" data-price="429000" data-img="images/sp8-ao-len.webp"><i class="bi bi-bag-plus me-1"></i>Thêm vào giỏ</button>
-              </div>
-            </article>
-          </div>
-
-          <!-- Sản phẩm 21 -->
-          <div class="col-6 col-lg-3 product-item" data-category="nu">
-            <article class="product-card h-100">
-              <div class="product-thumb">
-                <img src="images/sp21-so-mi-trang-nu.webp" alt="Áo sơ mi trắng nữ" loading="lazy" decoding="async">
-              </div>
-              <div class="product-body">
-                <h3 class="product-name">Sơ mi trắng nữ</h3>
-                <p class="product-desc">Sơ mi trắng thanh lịch, dễ phối cùng chân váy hoặc quần tây.</p>
-                <div class="price"><strong>399.000đ</strong></div>
-                <button type="button" class="btn btn-aura w-100 btn-add" data-id="sp21" data-name="Sơ mi trắng nữ" data-price="399000" data-img="images/sp21-so-mi-trang-nu.webp"><i class="bi bi-bag-plus me-1"></i>Thêm vào giỏ</button>
-              </div>
-            </article>
-          </div>
-
-          <!-- Sản phẩm 22 -->
-          <div class="col-6 col-lg-3 product-item" data-category="nu">
-            <article class="product-card h-100">
-              <div class="product-thumb">
-                <img src="images/sp22-blazer-be-nu.webp" alt="Áo blazer nữ màu be" loading="lazy" decoding="async">
-              </div>
-              <div class="product-body">
-                <h3 class="product-name">Blazer be nữ</h3>
-                <p class="product-desc">Blazer be thanh lịch, phom tôn dáng, phù hợp phong cách công sở.</p>
-                <div class="price"><strong>1.090.000đ</strong></div>
-                <button type="button" class="btn btn-aura w-100 btn-add" data-id="sp22" data-name="Blazer be nữ" data-price="1090000" data-img="images/sp22-blazer-be-nu.webp"><i class="bi bi-bag-plus me-1"></i>Thêm vào giỏ</button>
-              </div>
-            </article>
-          </div>
-
-          <!-- Sản phẩm 23 -->
-          <div class="col-6 col-lg-3 product-item" data-category="nu">
-            <article class="product-card h-100">
-              <div class="product-thumb">
-                <img src="images/sp23-ao-khoac-da-nu.webp" alt="Áo khoác dạ nữ màu nâu" loading="lazy" decoding="async">
-              </div>
-              <div class="product-body">
-                <h3 class="product-name">Áo khoác dạ nâu nữ</h3>
-                <p class="product-desc">Áo khoác dạ ấm áp với cổ ve cổ điển, dễ phối đồ mùa lạnh.</p>
-                <div class="price"><strong>1.490.000đ</strong></div>
-                <button type="button" class="btn btn-aura w-100 btn-add" data-id="sp23" data-name="Áo khoác dạ nâu nữ" data-price="1490000" data-img="images/sp23-ao-khoac-da-nu.webp"><i class="bi bi-bag-plus me-1"></i>Thêm vào giỏ</button>
-              </div>
-            </article>
-          </div>
-
-          <!-- Sản phẩm 24 -->
-          <div class="col-6 col-lg-3 product-item" data-category="nu">
-            <article class="product-card h-100">
-              <div class="product-thumb">
-                <img src="images/sp24-khan-len-be-nu.webp" alt="Khăn len nữ màu be" loading="lazy" decoding="async">
-              </div>
-              <div class="product-body">
-                <h3 class="product-name">Khăn len be nữ</h3>
-                <p class="product-desc">Khăn len màu be mềm mại, tạo điểm nhấn ấm áp cho trang phục.</p>
-                <div class="price"><strong>249.000đ</strong></div>
-                <button type="button" class="btn btn-aura w-100 btn-add" data-id="sp24" data-name="Khăn len be nữ" data-price="249000" data-img="images/sp24-khan-len-be-nu.webp"><i class="bi bi-bag-plus me-1"></i>Thêm vào giỏ</button>
-              </div>
-            </article>
-          </div>
-
-          <!-- Sản phẩm 26 -->
-          <div class="col-6 col-lg-3 product-item" data-category="nu">
-            <article class="product-card h-100">
-              <div class="product-thumb">
-                <img src="images/sp26-ao-choang-be-nu.webp" alt="Áo choàng nữ màu be" loading="lazy" decoding="async">
-              </div>
-              <div class="product-body">
-                <h3 class="product-name">Áo choàng be nữ</h3>
-                <p class="product-desc">Áo choàng be dáng dài, dễ khoác ngoài và phối đồ mùa thu đông.</p>
-                <div class="price"><strong>1.290.000đ</strong></div>
-                <button type="button" class="btn btn-aura w-100 btn-add" data-id="sp26" data-name="Áo choàng be nữ" data-price="1290000" data-img="images/sp26-ao-choang-be-nu.webp"><i class="bi bi-bag-plus me-1"></i>Thêm vào giỏ</button>
-              </div>
-            </article>
-          </div>
-
-          <!-- Sản phẩm 27 -->
-          <div class="col-6 col-lg-3 product-item" data-category="nu">
-            <article class="product-card h-100">
-              <div class="product-thumb">
-                <img src="images/sp27-jeans-xanh-nu.webp" alt="Quần jeans nữ màu xanh" loading="lazy" decoding="async">
-              </div>
-              <div class="product-body">
-                <h3 class="product-name">Quần jeans xanh nữ</h3>
-                <p class="product-desc">Jeans xanh phom đứng, dễ phối đồ và phù hợp mặc hằng ngày.</p>
-                <div class="price"><strong>499.000đ</strong></div>
-                <button type="button" class="btn btn-aura w-100 btn-add" data-id="sp27" data-name="Quần jeans xanh nữ" data-price="499000" data-img="images/sp27-jeans-xanh-nu.webp"><i class="bi bi-bag-plus me-1"></i>Thêm vào giỏ</button>
-              </div>
-            </article>
-          </div>
-
-          <!-- Sản phẩm 28 -->
-          <div class="col-6 col-lg-3 product-item" data-category="nu">
-            <article class="product-card h-100">
-              <div class="product-thumb">
-                <img src="images/sp28-ao-len-cardigan-nu.webp" alt="Áo cardigan len nữ màu be" loading="lazy" decoding="async">
-              </div>
-              <div class="product-body">
-                <h3 class="product-name">Cardigan len be nữ</h3>
-                <p class="product-desc">Cardigan len be mềm mại, dễ phối layer trong những ngày se lạnh.</p>
-                <div class="price"><strong>549.000đ</strong></div>
-                <button type="button" class="btn btn-aura w-100 btn-add" data-id="sp28" data-name="Cardigan len be nữ" data-price="549000" data-img="images/sp28-ao-len-cardigan-nu.webp"><i class="bi bi-bag-plus me-1"></i>Thêm vào giỏ</button>
-              </div>
-            </article>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ LÝ DO CHỌN AURA ============ -->
-    <section id="why" class="section section-dark">
-      <div class="container">
-        <h2 class="section-title text-white">Lý do bạn nên chọn AURA</h2>
-        <div class="row g-4">
-          <div class="col-sm-6 col-lg-3">
-            <div class="reason">
-              <i class="bi bi-patch-check"></i>
-              <h3 class="h5">Uy tín - Chất lượng</h3>
-              <p>Kiểm tra hàng trước khi thanh toán. Hoàn tiền nếu sản phẩm không đúng mô tả.</p>
-            </div>
-          </div>
-          <div class="col-sm-6 col-lg-3">
-            <div class="reason">
-              <i class="bi bi-lightning-charge"></i>
-              <h3 class="h5">Giao hàng nhanh</h3>
-              <p>Nội thành nhận hàng trong 24 giờ, các tỉnh khác từ 2 đến 4 ngày.</p>
-            </div>
-          </div>
-          <div class="col-sm-6 col-lg-3">
-            <div class="reason">
-              <i class="bi bi-cash-coin"></i>
-              <h3 class="h5">Giá hợp lý</h3>
-              <p>Giá niêm yết rõ ràng, nhiều ưu đãi theo mùa và không phát sinh phí ẩn.</p>
-            </div>
-          </div>
-          <div class="col-sm-6 col-lg-3">
-            <div class="reason">
-              <i class="bi bi-headset"></i>
-              <h3 class="h5">Hỗ trợ 24/7</h3>
-              <p>Đội ngũ tư vấn trả lời về size, chất liệu và cách phối đồ bất cứ lúc nào.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ STYLIST ============ -->
-    <section id="stylists" class="section">
-      <div class="container">
-        <h2 class="section-title">Đội ngũ stylist tiêu biểu</h2>
-        <div class="row g-4 justify-content-center">
-          <div class="col-6 col-md-3">
-            <div class="stylist text-center">
-              <img src="images/stylist1.webp" alt="Stylist Nguyễn Thị Hà" class="stylist-img" loading="lazy" decoding="async">
-              <h3 class="h5 mb-1">Nguyễn Thị Hà</h3>
-              <p class="text-muted mb-0">Stylist thời trang nữ</p>
-            </div>
-          </div>
-          <div class="col-6 col-md-3">
-            <div class="stylist text-center">
-              <img src="images/stylist2.webp" alt="Stylist Trần Minh Quân" class="stylist-img" loading="lazy" decoding="async">
-              <h3 class="h5 mb-1">Trần Minh Quân</h3>
-              <p class="text-muted mb-0">Stylist thời trang nam</p>
-            </div>
-          </div>
-          <div class="col-6 col-md-3">
-            <div class="stylist text-center">
-              <img src="images/stylist3.webp" alt="Stylist Hồ Thị Mai" class="stylist-img" loading="lazy" decoding="async">
-              <h3 class="h5 mb-1">Hồ Thị Mai</h3>
-              <p class="text-muted mb-0">Cố vấn phối đồ công sở</p>
-            </div>
-          </div>
-          <div class="col-6 col-md-3">
-            <div class="stylist text-center">
-              <img src="images/stylist4.webp" alt="Stylist Lê Văn Khoa" class="stylist-img" loading="lazy" decoding="async">
-              <h3 class="h5 mb-1">Lê Văn Khoa</h3>
-              <p class="text-muted mb-0">Cố vấn phong cách hằng ngày</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ HƯỚNG DẪN MUA HÀNG ============ -->
-    <section id="guide" class="section section-soft">
-      <div class="container">
-        <h2 class="section-title">Hướng dẫn mua hàng</h2>
-        <div class="row g-4">
-          <div class="col-md-6 col-lg-3">
-            <div class="step">
-              <span class="step-no">1</span>
-              <h3 class="h5">Chọn sản phẩm</h3>
-              <p class="text-muted mb-0">Lọc theo nam hoặc nữ, xem giá và đánh giá của khách đã mua.</p>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-3">
-            <div class="step">
-              <span class="step-no">2</span>
-              <h3 class="h5">Thêm vào giỏ</h3>
-              <p class="text-muted mb-0">Bấm "Thêm vào giỏ", mở giỏ hàng để chỉnh số lượng.</p>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-3">
-            <div class="step">
-              <span class="step-no">3</span>
-              <h3 class="h5">Điền thông tin</h3>
-              <p class="text-muted mb-0">Nhập tên, số điện thoại và địa chỉ nhận hàng, chọn cách thanh toán.</p>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-3">
-            <div class="step">
-              <span class="step-no">4</span>
-              <h3 class="h5">Nhận hàng</h3>
-              <p class="text-muted mb-0">Kiểm tra hàng trước khi thanh toán, đổi trả trong 30 ngày nếu chưa vừa ý.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ LIÊN HỆ ============ -->
-    <section id="contact" class="section">
-      <div class="container">
-        <h2 class="section-title">Liên hệ với chúng tôi</h2>
-        <div class="row g-5">
-          <div class="col-lg-5">
-            <ul class="list-unstyled contact-list">
-              <li><i class="bi bi-geo-alt"></i><span>Số 86 Phường Vinh Phú Thành Phố  Vinh Tỉnh Nghệ An</span></li>
-              <li><i class="bi bi-telephone"></i><span>+84 0123 456 789 (8:00 - 22:00 mỗi ngày)</span></li>
-              <li><i class="bi bi-envelope"></i><span>cskh@aurafashion.vn</span></li>
-              <li><i class="bi bi-clock"></i><span>Cửa hàng mở cửa 9:00 - 21:30</span></li>
-            </ul>
-          </div>
-          <div class="col-lg-7">
-            <form id="contactForm" class="needs-validation" novalidate>
-              <div class="row g-3">
-                <div class="col-md-6">
-                  <label for="cName" class="form-label">Họ và tên</label>
-                  <input type="text" class="form-control" id="cName" required minlength="2">
-                  <div class="invalid-feedback">Vui lòng nhập họ tên (ít nhất 2 ký tự).</div>
-                </div>
-                <div class="col-md-6">
-                  <label for="cPhone" class="form-label">Số điện thoại</label>
-                  <input type="tel" class="form-control" id="cPhone" required pattern="0[0-9]{9}" inputmode="numeric">
-                  <div class="invalid-feedback">Số điện thoại gồm 10 số, bắt đầu bằng 0.</div>
-                </div>
-                <div class="col-12">
-                  <label for="cEmail" class="form-label">Email</label>
-                  <input type="email" class="form-control" id="cEmail" required>
-                  <div class="invalid-feedback">Vui lòng nhập email hợp lệ, ví dụ: ten@gmail.com.</div>
-                </div>
-                <div class="col-12">
-                  <label for="cMsg" class="form-label">Nội dung cần tư vấn</label>
-                  <textarea class="form-control" id="cMsg" rows="4" required minlength="10"></textarea>
-                  <div class="invalid-feedback">Vui lòng nhập nội dung (ít nhất 10 ký tự).</div>
-                </div>
-                <div class="col-12">
-                  <button type="submit" class="btn btn-aura btn-lg">Gửi liên hệ</button>
-                </div>
-                <div class="col-12">
-                  <div id="contactResult" class="alert alert-success d-none mb-0" role="status">Đã gửi liên hệ. Chúng tôi sẽ phản hồi trong vòng 24 giờ.</div>
-                </div>
-              </div>
-            </form>
           </div>
         </div>
       </div>
@@ -710,16 +144,16 @@
     <div class="container">
       <div class="row g-5">
         <div class="col-lg-4">
-          <img src="images/logo-light.webp" alt="AURA Fashion" height="38" class="mb-3" loading="lazy" decoding="async">
+          <img src="images/logo-light.webp" alt="AURA Fashion" height="38" class="mb-3">
           <p>Thời trang nam nữ với form chuẩn, chất liệu tuyển chọn và gợi ý phối đồ từ stylist. Làm việc với tiêu chí uy tín, rõ ràng và nhanh chóng.</p>
         </div>
         <div class="col-6 col-lg-2">
           <h4 class="h6">Danh mục</h4>
           <ul class="list-unstyled footer-links">
-            <li><a href="#products" class="js-filter-link" data-filter="nam">Thời trang nam</a></li>
-            <li><a href="#products" class="js-filter-link" data-filter="nu">Thời trang nữ</a></li>
-            <li><a href="#guide">Hướng dẫn mua hàng</a></li>
-            <li><a href="#contact">Liên hệ</a></li>
+            <li><a href="san-pham.html?filter=nam">Thời trang nam</a></li>
+            <li><a href="san-pham.html?filter=nu">Thời trang nữ</a></li>
+            <li><a href="huong-dan.html">Hướng dẫn mua hàng</a></li>
+            <li><a href="lien-he.html">Liên hệ</a></li>
           </ul>
         </div>
         <div class="col-6 col-lg-2">
@@ -740,7 +174,7 @@
         </div>
       </div>
       <hr class="footer-line">
-      <p class="text-center small mb-0">&copy; <span id="year">2026</span> AURA Fashion. Sản phẩm demo phục vụ học tập.</p>
+      <p class="text-center small mb-0">&copy; <span id="year">2026</span> AURA Fashion. Sản phẩm do nhóm 6 thực hiện.</p>
     </div>
   </footer>
 

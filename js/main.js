@@ -64,6 +64,8 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
   filterBtns.forEach((btn) => btn.addEventListener("click", () => applyFilter(btn.dataset.filter)));
+  const requestedFilter = new URLSearchParams(window.location.search).get("filter");
+  if (requestedFilter === "nam" || requestedFilter === "nu") applyFilter(requestedFilter);
 
   // Các liên kết ở menu, banner, danh mục, footer cũng lọc được
   document.querySelectorAll(".js-filter-link").forEach((link) => {
@@ -71,14 +73,35 @@ document.addEventListener("DOMContentLoaded", function () {
   });
 
   /* ---------- Giỏ hàng ---------- */
-  const cart = []; // [{id, name, price, img, qty}]
   const cartCount = document.getElementById("cartCount");
   const cartItemsEl = document.getElementById("cartItems");
   const cartEmpty = document.getElementById("cartEmpty");
   const cartTotal = document.getElementById("cartTotal");
   const checkoutBtn = document.getElementById("checkoutBtn");
+  const cartStorageKey = "auraFashionCart";
+
+  function loadCart() {
+    const storedCart = sessionStorage.getItem(cartStorageKey);
+    if (!storedCart) return [];
+
+    const parsedCart = JSON.parse(storedCart);
+    const isValidCart = Array.isArray(parsedCart) && parsedCart.every((item) =>
+      item &&
+      typeof item.id === "string" &&
+      typeof item.name === "string" &&
+      typeof item.img === "string" &&
+      Number.isFinite(item.price) &&
+      Number.isInteger(item.qty) &&
+      item.qty > 0
+    );
+    if (!isValidCart) throw new Error("Dữ liệu giỏ hàng đã lưu không hợp lệ.");
+    return parsedCart;
+  }
+
+  const cart = loadCart();
 
   function renderCart() {
+    sessionStorage.setItem(cartStorageKey, JSON.stringify(cart));
     cartItemsEl.innerHTML = "";
     let total = 0, count = 0;
 
@@ -192,17 +215,19 @@ document.addEventListener("DOMContentLoaded", function () {
   const contactForm = document.getElementById("contactForm");
   const contactResult = document.getElementById("contactResult");
 
-  contactForm.addEventListener("submit", (e) => {
-    e.preventDefault();
-    contactResult.classList.add("d-none");
-    if (!contactForm.checkValidity()) {
-      contactForm.classList.add("was-validated");
-      return;
-    }
-    contactForm.reset();
-    contactForm.classList.remove("was-validated");
-    contactResult.classList.remove("d-none");
-  });
+  if (contactForm && contactResult) {
+    contactForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      contactResult.classList.add("d-none");
+      if (!contactForm.checkValidity()) {
+        contactForm.classList.add("was-validated");
+        return;
+      }
+      contactForm.reset();
+      contactForm.classList.remove("was-validated");
+      contactResult.classList.remove("d-none");
+    });
+  }
 
   /* ---------- Đăng ký nhận tin ---------- */
   const nlForm = document.getElementById("newsletterForm");

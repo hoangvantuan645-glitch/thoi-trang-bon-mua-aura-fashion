@@ -275,7 +275,7 @@ a:hover { color: var(--accent-dark); }
 .site-footer h4 { color: #fff; margin-bottom: 1rem; font-family: "Be Vietnam Pro", sans-serif; font-weight: 600; }
 .footer-links li { margin-bottom: .45rem; }
 .footer-links a, .social a { color: #c7cedd; text-decoration: none; }
-.footer-links a[href="#guide"] { white-space: nowrap; }
+.footer-links a[href="huong-dan.html"] { white-space: nowrap; }
 .footer-links a:hover, .social a:hover { color: var(--accent-light); }
 .footer-line { border-color: rgba(255, 255, 255, .15); margin: 2.5rem 0 1.25rem; }
 #nlMsg.ok { color: #9be3b0; }
