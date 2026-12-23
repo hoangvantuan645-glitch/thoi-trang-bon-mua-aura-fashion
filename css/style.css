@@ -1,5 +1,5 @@
 /* =========================================================
-   AURA Fashion - style.css
+   Thời trang Bốn Mùa AURA Fashion - style.css
    Bảng màu: navy #16213a | hồng đậm #c8485f | nền nhạt #f5f6f8
    Font: Playfair Display (tiêu đề) + Be Vietnam Pro (nội dung)
    ========================================================= */
@@ -61,6 +61,9 @@ a:hover { color: var(--accent-dark); }
 
 .site-nav { border-bottom: 1px solid var(--line); transition: box-shadow .25s; }
 .site-nav.scrolled { box-shadow: 0 4px 18px rgba(22, 33, 58, .10); }
+.site-nav .navbar-brand { display: flex; align-items: center; gap: .5rem; }
+.navbar-brand-name { color: var(--ink); font-size: .75rem; line-height: 1.2; white-space: nowrap; }
+.navbar-brand-name strong { font-size: .85rem; }
 .site-nav .nav-link {
   color: var(--ink);
   font-weight: 500;
